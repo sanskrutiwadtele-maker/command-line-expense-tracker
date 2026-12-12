@@ -1,0 +1,32 @@
+[
+    {
+        "date": "12-12-2026",
+        "category": "Food",
+        "amount": 150.0,
+        "note": "Lunch"
+    },
+    {
+        "date": "12-12-2026",
+        "category": "Travel",
+        "amount": 80.0,
+        "note": "Bus fare"
+    },
+    {
+        "date": "12-12-2026",
+        "category": "Food",
+        "amount": 100.0,
+        "note": "Snacks"
+    },
+    {
+        "date": "12-12-2026",
+        "category": "Food",
+        "amount": 150.0,
+        "note": "Lunch"
+    },
+    {
+        "date": "12-12-2026",
+        "category": "Travel",
+        "amount": 80.0,
+        "note": "Bus fare"
+    }
+]
